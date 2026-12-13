@@ -1,0 +1,35 @@
+PÁGINA DE KANEMCAM: CÓMO PUBLICARLA GRATIS
+==========================================
+
+Esta carpeta tiene 2 archivos que forman la página:
+  - index.html  (la página)
+  - icon.svg    (el logo)
+
+PASO 1. Activar la lista de espera (Formspree, gratis)
+  1. Entra a https://formspree.io y crea una cuenta gratis.
+  2. Pulsa "+ New Form", ponle de nombre "Lista KANEMCAM" y créalo.
+  3. Te muestra una dirección como https://formspree.io/f/abcdwxyz
+     Copia solo la parte final: abcdwxyz
+  4. Abre index.html con el Bloc de notas, busca la línea:
+        const FORMSPREE_ID = "";
+     y pega tu código entre las comillas:
+        const FORMSPREE_ID = "abcdwxyz";
+  5. Guarda. Los correos de la gente te llegarán a tu email y
+     los verás en el panel de Formspree.
+
+PASO 2. Publicarla en GitHub Pages (gratis)
+  1. Entra a https://github.com/new
+  2. Repository name: kanemcam-web
+     Márcalo como PUBLIC (GitHub Pages gratis necesita repositorio público).
+     Esto es solo la página, NO el código de la app, así que no hay riesgo.
+  3. Pulsa "Create repository" y luego "uploading an existing file".
+  4. Arrastra index.html e icon.svg y pulsa "Commit changes".
+  5. Ve a Settings > Pages. En "Branch" elige "main" y pulsa Save.
+  6. Espera 1 o 2 minutos. Tu página quedará en:
+        https://giangahernandez-sys.github.io/kanemcam-web/
+
+  Cuando compres kanemcam.com, en esa misma pantalla (Settings > Pages >
+  Custom domain) escribes kanemcam.com y sigues las instrucciones.
+
+Para cambiar textos: abre index.html con el Bloc de notas, cambia las
+palabras que quieras (sin tocar lo que está entre < >) y vuelve a subirlo.
