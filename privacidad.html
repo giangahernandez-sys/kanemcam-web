@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>KANEMCAM · Privacidad</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="icon.svg">
+<style>
+  :root{color-scheme:dark}
+  body{margin:0;background:#05070f;color:#e8f1ff;font:16px/1.6 "Segoe UI",system-ui,-apple-system,sans-serif;padding:32px 20px 60px}
+  main{max-width:720px;margin:0 auto}
+  h1{color:#00f0ff;margin:0 0 4px} h2{color:#ff2bd6;font-size:19px;margin:28px 0 6px}
+  p,li{color:#c9d4ec} .dim{color:#8a97b8;font-size:14px}
+  .big{font-size:19px;border-left:4px solid #b4ff39;padding:10px 14px;background:rgba(180,255,57,.07);border-radius:8px;color:#e8f1ff}
+  button{float:right;background:none;border:1px solid #00f0ff55;color:#00f0ff;border-radius:8px;padding:6px 12px;font-weight:700;cursor:pointer}
+  [hidden]{display:none}
+</style>
+</head>
+<body>
+<main>
+<button id="sw" type="button">EN</button>
+<p><a href="./" style="color:#00f0ff">← KANEMCAM</a></p>
+
+<article lang="es" id="es">
+  <h1>Privacidad de KANEMCAM</h1>
+  <p class="dim">Última actualización: 16 de diciembre de 2026</p>
+  <p class="big">Tu video y tu audio nunca salen de tu casa. Van directo de tu teléfono a tu PC por tu propia red Wi-Fi o por el cable USB.</p>
+
+  <h2>Qué hace la app con tu cámara y micrófono</h2>
+  <ul>
+    <li>El teléfono envía el video y el audio solo a tu PC, por tu red local. No pasan por ningún servidor de KANEMCAM ni de terceros.</li>
+    <li>El fondo con IA se calcula en tu teléfono y en tu PC. Las imágenes no se envían a ningún servicio de IA en internet.</li>
+    <li>KANEMCAM no graba nada. Si grabas o transmites, lo hace OBS con la configuración que tú elijas.</li>
+  </ul>
+
+  <h2>Qué se guarda y dónde</h2>
+  <ul>
+    <li><b>En tu PC</b>, en la carpeta <code>.streamcam</code> de la app: el código de acceso, el PIN y el certificado de la conexión segura.</li>
+    <li><b>En tu teléfono</b>, en el navegador: tus ajustes, tus looks guardados y la imagen de fondo que subas.</li>
+    <li>Puedes borrarlo todo: borra la carpeta <code>.streamcam</code> en la PC y los datos del sitio en el navegador del teléfono.</li>
+  </ul>
+
+  <h2>Cuándo se conecta a internet</h2>
+  <ul>
+    <li>Para buscar actualizaciones, la app de la PC consulta cada pocas horas un archivo con el número de la última versión en la web de KANEMCAM (GitHub Pages). Esa consulta no lleva datos tuyos, pero como en cualquier visita a una web, GitHub ve la dirección IP de tu conexión. Se puede apagar con <code>STREAMCAM_UPDATE_URL=0</code>.</li>
+    <li>Si instalaste la app con git, al abrirse descarga las actualizaciones desde GitHub.</li>
+    <li>No hay cuentas, ni publicidad, ni estadísticas de uso, ni rastreadores.</li>
+  </ul>
+
+  <h2>Lista de espera de la web</h2>
+  <p>Si te apuntas a la lista de espera en la web de KANEMCAM, tu correo y lo que elijas en el formulario (tu tipo de teléfono y dónde haces stream) se guardan en Formspree, el servicio que recibe el formulario. Solo se usan para avisarte del lanzamiento y saber qué priorizar. Puedes pedir que lo borremos respondiendo a cualquier correo que te enviemos.</p>
+
+  <h2>Cambios</h2>
+  <p>Si esta política cambia, se actualizará esta página y la fecha de arriba.</p>
+</article>
+
+<article lang="en" id="en" hidden>
+  <h1>KANEMCAM privacy</h1>
+  <p class="dim">Last updated: December 16, 2026</p>
+  <p class="big">Your video and audio never leave your home. They go straight from your phone to your PC over your own Wi-Fi or the USB cable.</p>
+
+  <h2>What the app does with your camera and microphone</h2>
+  <ul>
+    <li>The phone sends video and audio only to your PC, over your local network. They do not go through any KANEMCAM or third-party server.</li>
+    <li>The AI background runs on your phone and your PC. Images are not sent to any online AI service.</li>
+    <li>KANEMCAM records nothing. If you record or stream, OBS does it with the settings you choose.</li>
+  </ul>
+
+  <h2>What is stored and where</h2>
+  <ul>
+    <li><b>On your PC</b>, in the app’s <code>.streamcam</code> folder: the access code, the PIN and the secure-connection certificate.</li>
+    <li><b>On your phone</b>, in the browser: your settings, your saved looks and any background image you upload.</li>
+    <li>You can delete all of it: delete the <code>.streamcam</code> folder on the PC and the site data in the phone browser.</li>
+  </ul>
+
+  <h2>When it goes online</h2>
+  <ul>
+    <li>To look for updates, the PC app checks a file with the latest version number on the KANEMCAM website (GitHub Pages) every few hours. That request carries none of your data, but as with any website visit, GitHub sees your connection’s IP address. Turn it off with <code>STREAMCAM_UPDATE_URL=0</code>.</li>
+    <li>If you installed the app with git, it downloads updates from GitHub when it starts.</li>
+    <li>There are no accounts, ads, usage statistics or trackers.</li>
+  </ul>
+
+  <h2>Website waitlist</h2>
+  <p>If you join the waitlist on the KANEMCAM website, your email and what you pick in the form (your phone type and where you stream) are stored by Formspree, the service that receives the form. They are only used to tell you about the launch and to decide what to work on first. You can ask us to delete it by replying to any email we send you.</p>
+
+  <h2>Changes</h2>
+  <p>If this policy changes, this page and the date above will be updated.</p>
+</article>
+</main>
+<script>
+  let lang = 'es';
+  try { lang = localStorage.getItem('kanemcam.lang') || (/^es\b/i.test(navigator.language || 'es') ? 'es' : 'en'); } catch {}
+  const setLang = (l) => { try { localStorage.setItem('kanemcam.lang', l); } catch {} location.reload(); };
+  document.getElementById('es').hidden = lang !== 'es';
+  document.getElementById('en').hidden = lang === 'es';
+  document.documentElement.lang = lang;
+  const sw = document.getElementById('sw');
+  sw.textContent = lang === 'es' ? 'EN' : 'ES';
+  sw.onclick = () => setLang(lang === 'es' ? 'en' : 'es');
+</script>
+</body>
+</html>
